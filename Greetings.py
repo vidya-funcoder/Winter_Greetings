@@ -1,7 +1,4 @@
-"""Animated Christmas greeting card using Python turtle graphics.
-
-Run:  python christmas_card.py      (close the window to exit)
-"""
+"""Animated Christmas greeting card using Python turtle graphics."""
 import math
 import random
 import turtle
